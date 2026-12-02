@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  --night: #0b0d26;
+  --plum: #1a1440;
+  --ink: #14173a;
+  --gold: #f2b25c;
+  --gold-soft: #ffd9a0;
+  --crimson: #c8283c;
+  --crimson-deep: #6e1226;
+  --sakura: #f6b3c8;
+  --moon: #e4e1fa;
+  --glass: rgba(16, 17, 44, 0.76);
+  --glass-line: rgba(255, 226, 180, 0.22);
+  --display: 'Cinzel', Georgia, serif;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --ui: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ui);
+  color: var(--moon);
+  background: var(--night);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--display);
+}
+
+.font-serif-realm {
+  font-family: var(--serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Pointed gold-edged Crimson Realm primary CTA */
+.btn-frame {
+  --edge: var(--gold);
+  --fill: linear-gradient(180deg, #981f35, #520d1f);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 34px;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  font-size: 14px;
+  color: #ffe9c9;
+  text-shadow: 0 1px 10px rgba(255, 140, 106, 0.5);
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%);
+  background: var(--edge);
+  isolation: isolate;
+  transition: filter 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.btn-frame::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: var(--fill);
+  clip-path: inherit;
+  z-index: -1;
+}
+
+.btn-frame:hover:not(:disabled) {
+  filter: brightness(1.16) drop-shadow(0 0 14px rgba(242, 178, 92, 0.55));
+  transform: translateY(-1px);
+}
+
+.btn-frame:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-frame:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Cutout breathing + gentle sway */
+@keyframes cutoutBreathe {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-cutout-breathe {
+  animation: cutoutBreathe 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes bgSlowDrift {
+  0% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-1.4%, -0.5%, 0);
+  }
+}
+
+.animate-bg-drift {
+  animation: bgSlowDrift 38s ease-in-out infinite alternate;
+}
+
+@keyframes lanternFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-lantern-float {
+  animation: lanternFloat 4.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Cloud-curtain transition for entering the realm */
+@keyframes curtainLeft {
+  0% { transform: translateX(-110%); opacity: 0; }
+  35% { transform: translateX(0%); opacity: 0.98; }
+  70% { transform: translateX(0%); opacity: 0.98; }
+  100% { transform: translateX(-115%); opacity: 0; }
+}
+
+@keyframes curtainRight {
+  0% { transform: translateX(110%); opacity: 0; }
+  35% { transform: translateX(0%); opacity: 0.98; }
+  70% { transform: translateX(0%); opacity: 0.98; }
+  100% { transform: translateX(115%); opacity: 0; }
+}
+
+.cloud-left-anim {
+  animation: curtainLeft 1.35s cubic-bezier(0.65, 0, 0.25, 1) forwards;
+}
+
+.cloud-right-anim {
+  animation: curtainRight 1.35s cubic-bezier(0.65, 0, 0.25, 1) forwards;
+}
+
+/* Equipped Room Themes */
+[data-room-theme='moonlit_theme'] .sanctuary-scrim {
+  background: linear-gradient(125deg, rgba(8, 19, 44, 0.84) 0%, rgba(20, 35, 76, 0.62) 48%, rgba(10, 16, 40, 0.88) 100%),
+    radial-gradient(circle at 50% 24%, rgba(135, 164, 255, 0.26), transparent 52%);
+}
+
+[data-room-theme='lantern_theme'] .sanctuary-scrim {
+  background: linear-gradient(125deg, rgba(38, 16, 30, 0.84) 0%, rgba(68, 28, 48, 0.58) 48%, rgba(22, 13, 38, 0.88) 100%),
+    radial-gradient(circle at 50% 24%, rgba(255, 176, 92, 0.28), transparent 52%);
+}
+
+[data-room-theme='sakura_theme'] .sanctuary-scrim {
+  background: linear-gradient(125deg, rgba(32, 16, 44, 0.82) 0%, rgba(74, 34, 66, 0.55) 48%, rgba(18, 14, 38, 0.88) 100%),
+    radial-gradient(circle at 50% 24%, rgba(246, 179, 200, 0.30), transparent 52%);
+}
+
+/* Equipped Profile Frames */
+[data-profile-frame='sakura_frame'] .realm-avatar-ring {
+  box-shadow: 0 0 0 2px #f6b3c8, 0 0 18px rgba(246, 179, 200, 0.6);
+}
+
+[data-profile-frame='crimson_aura'] .realm-avatar-ring {
+  box-shadow: 0 0 0 2px #ff685d, 0 0 20px rgba(255, 81, 79, 0.65);
+}
+
+/* Slanted parallelogram companion card */
+.slant-card {
+  clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(11, 13, 38, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(242, 178, 92, 0.28);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 178, 92, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cutout-breathe,
+  .animate-bg-drift,
+  .animate-lantern-float {
+    animation: none !important;
+  }
+}

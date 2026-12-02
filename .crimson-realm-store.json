@@ -1,0 +1,959 @@
+{
+  "accounts": {
+    "c7bd444b-9da3-46a2-a473-b20a59f13c57": {
+      "id": "c7bd444b-9da3-46a2-a473-b20a59f13c57",
+      "email": "traveler@crimson.realm",
+      "passwordHash": "5a002aff4b1c77446aa779e6fdf03ba7b5176b06a51106aa6197be0cbe4bfdf7dddc9709579fe8f54e739f5e5f4f8a941c3fd612a0ca8f43a5c19b1e946ce83b",
+      "passwordSalt": "b27bd76f6dc39055b5cdb1b86c40d317",
+      "isGuest": false,
+      "display_name": "Akira",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "33560b6b-b09e-45af-aba7-f0bce6b5f1a3": {
+      "id": "33560b6b-b09e-45af-aba7-f0bce6b5f1a3",
+      "email": "guest-c83d73b0@crimson.realm",
+      "passwordHash": "d15580d097f44d996444d7282c5bea787404ab9521318654932d964d685d96768ef0f35555685dfbac1dc12585267bc17ffa5316a63aa03dfa2a48ab46378943",
+      "passwordSalt": "ef90839f3c3159d346efe92c925299fa",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "7f8372ab-4eac-49ab-a917-d3270e2882ed": {
+      "id": "7f8372ab-4eac-49ab-a917-d3270e2882ed",
+      "email": "guest-80c54220@crimson.realm",
+      "passwordHash": "127e5855f522677b2976dddf8e55ac80d7a3f755ff63ad8ac02114bae14eceabf0818209b2492700c8101a36ebb3395b1b1b8700228e8ae394b068ff3d48068c",
+      "passwordSalt": "d2be7dcd5a5c7f15a676f1b5f7a656a0",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "510e41ee-5689-4935-b30f-97126b317745": {
+      "id": "510e41ee-5689-4935-b30f-97126b317745",
+      "email": "guest-4379fe66@crimson.realm",
+      "passwordHash": "143721d5a3219bf4cd6602c7a1fd92ddaca0f08721a41d5b033d0bde31d1b682a764bb0722d946e298ea1533d4314ba5be176590529aff606ffaf32beb00babd",
+      "passwordSalt": "fd324b73bcfb4fa2e23b022b2d1db6ec",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "d9e4dd48-2713-4478-b89b-6774945fc980": {
+      "id": "d9e4dd48-2713-4478-b89b-6774945fc980",
+      "email": "sora_1796210740547@crimson.realm",
+      "passwordHash": "69b23f4f365f54026149e0290d7f7761f61e2d4514b77ec061277bde59ed527a62c0ae812a67f2db0edcdc07d26f52e7b0184de62d173d6b4f1e6e35357de0cf",
+      "passwordSalt": "82162dbdad27816a2e3336d9d3911b57",
+      "isGuest": false,
+      "display_name": "Sora",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": false,
+      "xp": 40,
+      "ember_coins": 120,
+      "moon_shards": 10,
+      "realm_crystals": 2,
+      "streak": 1,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 0,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 6,
+        "merry": 4,
+        "hinata": 4,
+        "yuri": 4
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [],
+      "equipped": {
+        "Room": "",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 1,
+        "gift_crane": 0,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "de8ce1d3-2bc1-40bb-a390-ec082de418e1": {
+      "id": "de8ce1d3-2bc1-40bb-a390-ec082de418e1",
+      "email": "sora_1796210830743@crimson.realm",
+      "passwordHash": "a2ac90b88bd7d0feff63d6217694ba7790e6ca44c6fb1b426ed2ab902778b46c71364821175fe157539f83389652ef09a762f03e5a5ee64a63700efe3fd4d575",
+      "passwordSalt": "1e93aa15fd7fc611e2b83166de292522",
+      "isGuest": false,
+      "display_name": "Sora",
+      "crest": "sakura",
+      "activeCompanion": "merry",
+      "onboardingCompleted": true,
+      "xp": 245,
+      "ember_coins": 450,
+      "moon_shards": 46,
+      "realm_crystals": 6,
+      "streak": 2,
+      "last_daily_claim": "2026-12-02",
+      "last_free_divination": "2026-12-02",
+      "messagesSent": 0,
+      "giftsGiven": 0,
+      "divinationsDrawn": 1,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 6,
+        "merry": 14,
+        "hinata": 4,
+        "yuri": 4
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [],
+      "equipped": {
+        "Room": "",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 3,
+        "gift_crane": 0,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "b1085fa8-3f1c-4707-9ee8-03cdb5c3b274": {
+      "id": "b1085fa8-3f1c-4707-9ee8-03cdb5c3b274",
+      "email": "guest-0536bca7@crimson.realm",
+      "passwordHash": "645e589e41ff272d44927358994e6b1bbe5c608988235d70a591ea842209b5a022d38c97fbb15a5a59b9ca751ee6a05038e52690b260cca2dd683fdc77c3e294",
+      "passwordSalt": "a81b1f1e8a1f076a88cc16ae775a65e1",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 385,
+      "ember_coins": 537,
+      "moon_shards": 48,
+      "realm_crystals": 6,
+      "streak": 4,
+      "last_daily_claim": "2026-12-02",
+      "last_free_divination": "2026-12-02",
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 1,
+      "realmVisits": 1,
+      "affinity": {
+        "hisoka": 21,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 2,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "46b8504f-b4ff-4aa5-97fc-a26b3edced6b": {
+      "id": "46b8504f-b4ff-4aa5-97fc-a26b3edced6b",
+      "email": "guest-520f4d4a@crimson.realm",
+      "passwordHash": "c8bff9ed8ccf2d4e37c2753bc3f3d8f040e68fc9669a856138ed48fbdb9d10073afcef09b3504a8c992f9340aaf1ee7f4a19558e2f4d8bd3743efbfb6c24a22d",
+      "passwordSalt": "f4d963f27670dcff33387e540f5de162",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 220,
+      "ember_coins": 302,
+      "moon_shards": 28,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 1,
+      "affinity": {
+        "hisoka": 21,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "9a63db4f-6cb7-416f-a8a2-1dfbc07cc359": {
+      "id": "9a63db4f-6cb7-416f-a8a2-1dfbc07cc359",
+      "email": "guest-b406e773@crimson.realm",
+      "passwordHash": "976414de2cbb7b29a58ff6f802a2e3a378e266128d1574445e1f6a91eea59b05d9cd390f68c24d3c627f3c838072be92c526a2d99add621e0581bfe6b8632126",
+      "passwordSalt": "0d30e29b3980e9592a1875ab5011b796",
+      "isGuest": true,
+      "display_name": "qs",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 303,
+      "ember_coins": 433,
+      "moon_shards": 51,
+      "realm_crystals": 6,
+      "streak": 2,
+      "last_daily_claim": "2026-12-02",
+      "last_free_divination": null,
+      "messagesSent": 1,
+      "giftsGiven": 1,
+      "divinationsDrawn": 0,
+      "realmVisits": 2,
+      "affinity": {
+        "hisoka": 29,
+        "merry": 4,
+        "hinata": 4,
+        "yuri": 4
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [],
+      "equipped": {
+        "Room": "",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 1,
+        "gift_crane": 0,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [
+          {
+            "id": "3cf8b6e2-ed32-4c15-a9a6-08d9d8407cd0",
+            "role": "user",
+            "text": "hi",
+            "ts": 1796235249135
+          },
+          {
+            "id": "e3bfcf9c-d340-42e1-93aa-ecf8eb7946dc",
+            "role": "bot",
+            "text": "Hey there, qs! I'm so glad you wandered up to the Moonlit Shrine tonight—the starlight reflecting off the old stone lanterns makes the whole Crimson Realm look like it's glowing. Were you exploring the rooftops, or did the sound of the shrine bells draw you in?",
+            "actionCue": "waves enthusiastically beside a flickering stone lantern",
+            "mood": "joyful",
+            "suggestedReplies": [
+              "I followed the lanterns up here.",
+              "What are you doing at the shrine?",
+              "The view of the town is amazing."
+            ],
+            "ts": 1796235249136
+          },
+          {
+            "id": "bbedbb6f-a4f8-48d7-a557-487bb3e748d7",
+            "role": "gift",
+            "text": "Presented Spiced Matcha Tea",
+            "giftName": "Spiced Matcha Tea",
+            "ts": 1796235286319
+          },
+          {
+            "id": "39abcb76-b1ea-4366-8a28-1a45c6e59521",
+            "role": "bot",
+            "text": "Thank you for the Spiced Matcha Tea, qs. It feels even warmer coming from you.",
+            "actionCue": "accepts your offering with a gentle smile",
+            "mood": "joyful",
+            "suggestedReplies": [
+              "Race me to the vermilion torii bridge!",
+              "What trouble did you find by the lakeside?",
+              "Let us grab warm tea at the lantern stall."
+            ],
+            "ts": 1796235286320
+          }
+        ],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "cd8a1376-cc74-4596-818c-7a349913f8e5": {
+      "id": "cd8a1376-cc74-4596-818c-7a349913f8e5",
+      "email": "guest-1a9b647c@crimson.realm",
+      "passwordHash": "0aad38a9aa1ff6b0019a44e5d2a9fa3e264d901c744dc512691f43bc790c7c47a873d539d7f398bea6122d3844128f93e059ee3d792be56fb66202095c1d532b",
+      "passwordSalt": "77a31c09b65beda507255067e2dd91e3",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "2e9f8780-2d86-4f65-8915-f13d5084d33f": {
+      "id": "2e9f8780-2d86-4f65-8915-f13d5084d33f",
+      "email": "guest-b7574a7a@crimson.realm",
+      "passwordHash": "22ed66d7dae43d9f51c19394d435bca29770fd3fe5d14cf95784d504b2d7fbbe3ad3df33243b85c3a24488406d1a7ad3fa403eff2c3cc197dbe29de46033c589",
+      "passwordSalt": "8d0c4914f35044b48fae49feaa9ef9e2",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 213,
+      "ember_coins": 298,
+      "moon_shards": 26,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 3,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 20,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [
+          {
+            "id": "6d6ed2e8-a033-4ab1-a95c-e1a9acd3e665",
+            "role": "user",
+            "text": "Hello Kiana, how are the lanterns tonight?",
+            "ts": 1796237515576
+          },
+          {
+            "id": "adcb7a53-39da-4fd2-99b7-c89f09e23051",
+            "role": "bot",
+            "text": "They're glowing brighter than ever tonight, Wandering Traveler! Each one carries a little wish into the starlit sky above the rooftops. I was just hoping someone fun would wander by to share the view with me!",
+            "actionCue": "spins around beside a floating paper lantern, smiling brightly",
+            "mood": "joyful",
+            "suggestedReplies": [
+              "What kind of wish did you make?",
+              "The rooftops look amazing from here.",
+              "Are there any festivals happening tonight?"
+            ],
+            "ts": 1796237515577
+          }
+        ],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "00bb37fc-e317-4fa4-afe9-57a563917fa3": {
+      "id": "00bb37fc-e317-4fa4-afe9-57a563917fa3",
+      "email": "guest-e1533625@crimson.realm",
+      "passwordHash": "72c6c011f192e61e2bc19954135ff3c7a655ab9cfd6150b2d21c203e72a90db52715f07040996f18ad74a127b59b47d4f30048f975265b08f1b91f1c7f837b84",
+      "passwordSalt": "32804c7fe75d36064713b76c33e5fc27",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 185,
+      "ember_coins": 280,
+      "moon_shards": 24,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 2,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "2cbae839-6c3a-420f-bb1e-5db9a0fec2ed": {
+      "id": "2cbae839-6c3a-420f-bb1e-5db9a0fec2ed",
+      "email": "guest-7c288dbf@crimson.realm",
+      "passwordHash": "43b63c5f271393bb82d577b70f1564cf67b167850fd70559143043d22493a280057a0f4c4601717850f9b312c165f340f39c3de8c06358474684faf33d40fc52",
+      "passwordSalt": "82eddb9b2c9abda59861da04138c653e",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 213,
+      "ember_coins": 298,
+      "moon_shards": 26,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 3,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 20,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [
+          {
+            "id": "065c3222-a634-4641-808f-14e99fc007ed",
+            "role": "user",
+            "text": "The lantern light on the canal looks magical tonight!",
+            "ts": 1796237623278
+          },
+          {
+            "id": "1e8e80f0-0305-48aa-8cb0-56040819deda",
+            "role": "bot",
+            "text": "It really is like the stars decided to come down for a swim in the canal! The way the red paper glows against the dark water always makes me want to leap across the rooftops and chase the moonlight. Isn't it just the most enchanting night you've ever seen, Wandering Traveler?",
+            "actionCue": "spins around with a bright grin amidst the swaying lanterns",
+            "mood": "joyful",
+            "suggestedReplies": [
+              "It is truly breathtaking, Kiana.",
+              "Do you often explore these rooftops?",
+              "Show me where the view is best!"
+            ],
+            "ts": 1796237623279
+          }
+        ],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "8d752c03-aea5-4e17-962b-d9ef5b1fb1a6": {
+      "id": "8d752c03-aea5-4e17-962b-d9ef5b1fb1a6",
+      "email": "guest-44c2beda@crimson.realm",
+      "passwordHash": "d39aa59efc2b03a507f14920acfc170b5e0d9b3867cb7cacaca1edd12b0bb1a2237379b172f7dbeeace5f8e7f0092474677c3513fee90ccef9ee8bfc5ddcc163",
+      "passwordSalt": "3ecacfdc2107d5be1598eaf56252f679",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "hisoka",
+      "onboardingCompleted": true,
+      "xp": 213,
+      "ember_coins": 298,
+      "moon_shards": 26,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 3,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 20,
+        "merry": 12,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [
+          {
+            "id": "2b9735e7-b8de-457c-92e1-10ad5ecfb512",
+            "role": "user",
+            "text": "The lantern light on the canal looks magical tonight!",
+            "ts": 1796238058960
+          },
+          {
+            "id": "57df75fb-0f72-4f51-9339-02cd789b8f7b",
+            "role": "bot",
+            "text": "It really is, isn't it? The water catches the soft glow of the paper lanterns, making the whole canal look like a river of fallen stars flowing through our little Crimson Realm. I could spend all night just watching the ripples dance under the moonlight with you!",
+            "actionCue": "leans over the wooden railing with a bright, captivated smile",
+            "mood": "joyful",
+            "suggestedReplies": [
+              "It is truly a beautiful sight here.",
+              "Do you come here often to think?",
+              "Tell me more about this magical town."
+            ],
+            "ts": 1796238058961
+          }
+        ],
+        "merry": [],
+        "hinata": [],
+        "yuri": []
+      }
+    },
+    "3507aed9-274a-4f77-ad21-2a8d5eb85613": {
+      "id": "3507aed9-274a-4f77-ad21-2a8d5eb85613",
+      "email": "guest-63f7e7e5@crimson.realm",
+      "passwordHash": "57a549ad8b13898c511da95e60b49fc319ea622bea33d5e3709c816504c71df1b48326bade4252894a0f939c1a66edfd5f79a91880df418713cc8f98ab66f34d",
+      "passwordSalt": "3b9416aec9f3af5920a33caf68631b18",
+      "isGuest": true,
+      "display_name": "Wandering Traveler",
+      "crest": "sakura",
+      "activeCompanion": "merry",
+      "onboardingCompleted": true,
+      "xp": 213,
+      "ember_coins": 298,
+      "moon_shards": 26,
+      "realm_crystals": 4,
+      "streak": 3,
+      "last_daily_claim": null,
+      "last_free_divination": null,
+      "messagesSent": 3,
+      "giftsGiven": 0,
+      "divinationsDrawn": 0,
+      "realmVisits": 0,
+      "affinity": {
+        "hisoka": 18,
+        "merry": 14,
+        "hinata": 9,
+        "yuri": 7
+      },
+      "chatLevels": {
+        "hisoka": 1,
+        "merry": 1,
+        "hinata": 1,
+        "yuri": 1
+      },
+      "owned": [
+        "moonlit_theme"
+      ],
+      "equipped": {
+        "Room": "moonlit_theme",
+        "Profile": "",
+        "Badge": ""
+      },
+      "giftsInventory": {
+        "gift_matcha": 2,
+        "gift_crane": 1,
+        "gift_hairpin": 0,
+        "gift_charm": 0
+      },
+      "claimedQuests": [],
+      "chats": {
+        "hisoka": [],
+        "merry": [
+          {
+            "id": "0c7241cd-f7a9-48c5-bd71-52f0c2a4423b",
+            "role": "user",
+            "text": "Good evening Himeko, care to share a cup of spiced tea?",
+            "ts": 1796238726626
+          },
+          {
+            "id": "c73fea32-508a-4c6d-8995-96e6b988ab3c",
+            "role": "bot",
+            "text": "A warm welcome to you, Wandering Traveler. I was just admiring how the Lantern Sanctuary glows tonight, but your company makes the tea taste so much sweeter. Please, sit and let me pour you a cup.",
+            "actionCue": "Himeko pours steaming spiced tea while smiling under the lanterns",
+            "mood": "passionate",
+            "suggestedReplies": [
+              "Tell me more about the Crimson Realm.",
+              "Do you often come here to reflect?",
+              "Your hospitality is truly appreciated, Himeko."
+            ],
+            "ts": 1796238726627
+          }
+        ],
+        "hinata": [],
+        "yuri": []
+      }
+    }
+  },
+  "sessions": {
+    "618e773b5fe25f823f0e64b471e843ecf028666d87a1601a": "33560b6b-b09e-45af-aba7-f0bce6b5f1a3",
+    "1f24d527dfe25a2b8e11f53113f86372cc91b244c2d42bbf": "7f8372ab-4eac-49ab-a917-d3270e2882ed",
+    "ce1994710698bfa1e4638435afafc0e5ce98a5006ca5fce0": "510e41ee-5689-4935-b30f-97126b317745",
+    "2162c357b8d800a13fa28d41766d7297e2b5f4eec0dceda7": "d9e4dd48-2713-4478-b89b-6774945fc980",
+    "8ec12a406f4c6b9611e4781e00fa672a130e00a867b338e8": "de8ce1d3-2bc1-40bb-a390-ec082de418e1",
+    "26ba3d3398cf6475f1b2c8719ca98e378388e2ccfc986f8e": "b1085fa8-3f1c-4707-9ee8-03cdb5c3b274",
+    "aea36aca2775787d1f8d600193ca184034c4bb684a7fa185": "46b8504f-b4ff-4aa5-97fc-a26b3edced6b",
+    "94c6f3d4d32d45a23d4416c18c9e6c447b4ba10fb091c187": "9a63db4f-6cb7-416f-a8a2-1dfbc07cc359",
+    "df7dc640b59fb4956e0897b3d034f66a5d4bdd954da376ac": "cd8a1376-cc74-4596-818c-7a349913f8e5",
+    "c5f8632487bc56df3e787511679e062c77e248873c638321": "2e9f8780-2d86-4f65-8915-f13d5084d33f",
+    "704955c85a6df3b02a3b7eb40ea9ea81dfa271bb329e93ef": "00bb37fc-e317-4fa4-afe9-57a563917fa3",
+    "cd1ab05779daff652c85729ca47d06dbbbb3345858916c92": "2cbae839-6c3a-420f-bb1e-5db9a0fec2ed",
+    "a89db2e91ec48b9543467ce69294cef600bec32504892768": "8d752c03-aea5-4e17-962b-d9ef5b1fb1a6",
+    "40793751e3e28ce16d54c4d7b831ba62004ab4afb9d56f51": "3507aed9-274a-4f77-ad21-2a8d5eb85613"
+  }
+}
