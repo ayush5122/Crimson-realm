@@ -1,0 +1,8 @@
+{
+  "name": "Crimson Realm",
+  "description": "An atmospheric moonlit lantern sanctuary and interactive AI companion RPG with character cutouts, Traveler Hall activities, quests, boutique customization, and dual-avatar Partner Realm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
