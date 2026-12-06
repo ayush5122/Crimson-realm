@@ -6,3 +6,11 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Private database
+.crimson-realm-store.json
+.crimson-realm-store.json.tmp
+
+# Environment secrets
+.env
+.env.local
